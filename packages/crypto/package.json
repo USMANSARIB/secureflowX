@@ -1,0 +1,6 @@
+{
+    "name": "@secureflowx/crypto",
+    "version": "0.1.0",
+    "main": "src/encryption.js",
+    "dependencies": {}
+}

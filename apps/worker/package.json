@@ -1,0 +1,16 @@
+{
+    "name": "@secureflowx/worker",
+    "version": "0.1.0",
+    "main": "src/worker.js",
+    "scripts": {
+        "start": "node src/worker.js"
+    },
+    "dependencies": {
+        "dockerode": "^4.0.0",
+        "@temporalio/client": "^1.8.6",
+        "@temporalio/worker": "^1.8.6",
+        "@temporalio/workflow": "^1.8.6",
+        "@temporalio/activity": "^1.8.6",
+        "@secureflowx/telemetry": "*"
+    }
+}
